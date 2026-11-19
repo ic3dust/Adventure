@@ -1,13 +1,19 @@
 ﻿// Kariera.cpp : Defines the entry point for the application.
 //
-
+#include "Otazky_1.h"
 #include "Kariera.h"
 #include "Etapa_1.h"
 #include "Hra_prvocisla.h"
+
+
 #include <time.h>	// rand()
 #include <stdlib.h> // rand()
+#include <ctype.h>
+#include <stdio.h>
+#include <string.h>
 
-#include "Otazky_1.h"
+
+
 
 using namespace std;
 
@@ -99,20 +105,42 @@ int main()
 
 	// DALSI ETAPA
 	*/
-	hra_prvocisla();
-	otazka(10);
-	return 0;
-    /*int vek = 1;
+	//hra_prvocisla();
+	//otazka(10);
+
+
 
 	
+	int vek = 1;
+	int cmd; // deklarácia pred cyklom, aby bola viditeľná aj v podmienke while
 
-    while (vek < 10)
-    {
-         //  vracet iq + spravna/ne?
+	do
+	{
+		int c;
+		while ((c = getchar()) != '\n');
+
+		printf("O: Otazka, D: Prvocisla_hra, Q: Konec \n");
+		cmd = getchar();
+		if (cmd != '\n')
+		{
+			int c;
+			while ((c = getchar()) != '\n');
+		}
+
+		if (tolower(cmd) == 'o')
+		{
+			otazka(vek);
+		}
+		else if (tolower(cmd) == 'd')
+		{
+			hra_prvocisla();
+		}
+
 		vek++;
-	}
-    otazka(vek);
-    otazka(vek);
+
+	} while (!(tolower(cmd) == 'q'));
+
+
     // PRCACE
     // if (vek >=10){
     // 	while (vek != 80){
@@ -122,5 +150,5 @@ int main()
     // 		vek ++;
     // 	}
     // }*/
-
+	return 0;
 }

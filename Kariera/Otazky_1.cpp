@@ -4,8 +4,8 @@
 
 int otazka(int vek )
 {
-    int x= rand_range(0,10);
-    int y= rand_range(0,10);
+    int x= rand_range(0,100);
+    int y= rand_range(0,100);
     int spolu = x+y;
     int odpoved= 0;
     printf("Vyrieš príklad máš na to 3 pokusy \n");

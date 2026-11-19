@@ -11,14 +11,14 @@ void vlastnost_postavy() {
 
 	// JMENO + VELKE PISMENO 
 	printf("Vitame ve hre adventure! Budete resit nejakou %smatiku%s ! Jak se jmenujete ? (Jmeno < 20 pismen) --> ", RED, WHI);
-	scanf_s("%19s", postava.jmeno, (unsigned)(sizeof(postava.jmeno)))	; //pro pochopeni delky jmena proto, aby
+	scanf("%19s", postava.jmeno, (unsigned)(sizeof(postava.jmeno)))	; //pro pochopeni delky jmena proto, aby
 	// pretypovani, protoze vrati size_t - int data typ urceny pro vyjadrovani velikosti objektu v pameti
 	postava.jmeno[0] = (char)toupper((unsigned char)postava.jmeno[0]);
 	printf("Super, pane/pani %s %s %s !\nPojd'me si zvolit %svlastnost%s postavy !\n\n",GR, postava.jmeno, WHI, CYA, WHI);
 
 	// VLASTNOST
 	printf("Jste spise moudry (1), aktivni (2) anebo drzy (3) hrac? --> ");
-	if (scanf_s("%d", &vlastnost)!=1) {
+	if (scanf("%d", &vlastnost)!=1) {
 		printf("%sChyba u naskenovani hodnoty vlastnosti !\n\n%s", RED, WHI);
 		return;
 	} // kontrola
@@ -52,7 +52,7 @@ void vzhled_postavy() {
 	printf("Dale si vybereme rysy atraktivity: \n");
 	printf("Mate %svlasy%s ? (1 - Ano, 0 - Ne) --> ", PIN, WHI);
 
-	if (scanf_s("%d", &uces)!=1) {
+	if (scanf("%d", &uces)!=1) {
 		printf("%sChyba u naskenovani hodnoty ucesu !\n\n%s", RED, WHI);
 		return;
 	} // kontrola
@@ -64,7 +64,7 @@ void vzhled_postavy() {
 	case 1:
 		printf("Jste cernovlasy? (1 - Ano, 0 - Ne) -> ");
 
-		if (scanf_s("%d", &vlasy)!=1) {
+		if (scanf("%d", &vlasy)!=1) {
 			printf("%sChyba u naskenovani hodnoty vlasu !\n\n%s", RED, WHI);
 			return;
 		} // kontrola

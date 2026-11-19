@@ -1251,7 +1251,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/dominik/Dokumenty/GIT/Textohra/build/Desktop_Debug"
+			"value" : "/home/dominik/Dokumenty/GIT/Textohra/build/Desktop_Debug/Kariera"
 		},
 		{
 			"name" : "Kariera_IS_TOP_LEVEL",
@@ -1263,7 +1263,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "ON"
+			"value" : "OFF"
 		},
 		{
 			"name" : "Kariera_SOURCE_DIR",
@@ -1275,7 +1275,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "/home/dominik/Dokumenty/GIT/Textohra"
+			"value" : "/home/dominik/Dokumenty/GIT/Textohra/Kariera"
 		},
 		{
 			"name" : "QTCREATOR_CMAKE_HELPER_DIRECTORY",

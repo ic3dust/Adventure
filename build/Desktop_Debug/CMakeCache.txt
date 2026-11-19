@@ -237,13 +237,13 @@ CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
 //Value Computed by CMake
-Kariera_BINARY_DIR:STATIC=/home/dominik/Dokumenty/GIT/Textohra/build/Desktop_Debug
+Kariera_BINARY_DIR:STATIC=/home/dominik/Dokumenty/GIT/Textohra/build/Desktop_Debug/Kariera
 
 //Value Computed by CMake
-Kariera_IS_TOP_LEVEL:STATIC=ON
+Kariera_IS_TOP_LEVEL:STATIC=OFF
 
 //Value Computed by CMake
-Kariera_SOURCE_DIR:STATIC=/home/dominik/Dokumenty/GIT/Textohra
+Kariera_SOURCE_DIR:STATIC=/home/dominik/Dokumenty/GIT/Textohra/Kariera
 
 //No help, variable specified on the command line.
 QT_CREATOR_ENABLE_MAINTENANCE_TOOL_PROVIDER:BOOL=ON

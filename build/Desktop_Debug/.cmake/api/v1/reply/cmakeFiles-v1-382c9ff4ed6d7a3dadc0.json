@@ -201,6 +201,14 @@
 		},
 		{
 			"path" : "Kariera/CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Desktop_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Desktop_Debug/.qtcreator/cmake-helper/package-manager.cmake"
 		}
 	],
 	"kind" : "cmakeFiles",

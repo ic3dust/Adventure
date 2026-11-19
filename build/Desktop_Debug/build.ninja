@@ -86,17 +86,33 @@ build Kariera/CMakeFiles/Kariera.dir/Kariera.cpp.o: CXX_COMPILER__Kariera_unscan
   OBJECT_FILE_DIR = Kariera/CMakeFiles/Kariera.dir
   TARGET_SUPPORT_DIR = Kariera/CMakeFiles/Kariera.dir
 
-build Kariera/CMakeFiles/Kariera.dir/Verze0.cpp.o: CXX_COMPILER__Kariera_unscanned_Debug /home/dominik/Dokumenty/GIT/Textohra/Kariera/Verze0.cpp || cmake_object_order_depends_target_Kariera
+build Kariera/CMakeFiles/Kariera.dir/Otazky_1.cpp.o: CXX_COMPILER__Kariera_unscanned_Debug /home/dominik/Dokumenty/GIT/Textohra/Kariera/Otazky_1.cpp || cmake_object_order_depends_target_Kariera
   CONFIG = Debug
-  DEP_FILE = Kariera/CMakeFiles/Kariera.dir/Verze0.cpp.o.d
+  DEP_FILE = Kariera/CMakeFiles/Kariera.dir/Otazky_1.cpp.o.d
   FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
   OBJECT_DIR = Kariera/CMakeFiles/Kariera.dir
   OBJECT_FILE_DIR = Kariera/CMakeFiles/Kariera.dir
   TARGET_SUPPORT_DIR = Kariera/CMakeFiles/Kariera.dir
 
-build Kariera/CMakeFiles/Kariera.dir/Otazky_1.cpp.o: CXX_COMPILER__Kariera_unscanned_Debug /home/dominik/Dokumenty/GIT/Textohra/Kariera/Otazky_1.cpp || cmake_object_order_depends_target_Kariera
+build Kariera/CMakeFiles/Kariera.dir/Random.cpp.o: CXX_COMPILER__Kariera_unscanned_Debug /home/dominik/Dokumenty/GIT/Textohra/Kariera/Random.cpp || cmake_object_order_depends_target_Kariera
   CONFIG = Debug
-  DEP_FILE = Kariera/CMakeFiles/Kariera.dir/Otazky_1.cpp.o.d
+  DEP_FILE = Kariera/CMakeFiles/Kariera.dir/Random.cpp.o.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = Kariera/CMakeFiles/Kariera.dir
+  OBJECT_FILE_DIR = Kariera/CMakeFiles/Kariera.dir
+  TARGET_SUPPORT_DIR = Kariera/CMakeFiles/Kariera.dir
+
+build Kariera/CMakeFiles/Kariera.dir/Textove_funkce.cpp.o: CXX_COMPILER__Kariera_unscanned_Debug /home/dominik/Dokumenty/GIT/Textohra/Kariera/Textove_funkce.cpp || cmake_object_order_depends_target_Kariera
+  CONFIG = Debug
+  DEP_FILE = Kariera/CMakeFiles/Kariera.dir/Textove_funkce.cpp.o.d
+  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = Kariera/CMakeFiles/Kariera.dir
+  OBJECT_FILE_DIR = Kariera/CMakeFiles/Kariera.dir
+  TARGET_SUPPORT_DIR = Kariera/CMakeFiles/Kariera.dir
+
+build Kariera/CMakeFiles/Kariera.dir/Etapa_1.cpp.o: CXX_COMPILER__Kariera_unscanned_Debug /home/dominik/Dokumenty/GIT/Textohra/Kariera/Etapa_1.cpp || cmake_object_order_depends_target_Kariera
+  CONFIG = Debug
+  DEP_FILE = Kariera/CMakeFiles/Kariera.dir/Etapa_1.cpp.o.d
   FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
   OBJECT_DIR = Kariera/CMakeFiles/Kariera.dir
   OBJECT_FILE_DIR = Kariera/CMakeFiles/Kariera.dir
@@ -110,7 +126,7 @@ build Kariera/CMakeFiles/Kariera.dir/Otazky_1.cpp.o: CXX_COMPILER__Kariera_unsca
 #############################################
 # Link the executable Kariera/Kariera
 
-build Kariera/Kariera: CXX_EXECUTABLE_LINKER__Kariera_Debug Kariera/CMakeFiles/Kariera.dir/Kariera.cpp.o Kariera/CMakeFiles/Kariera.dir/Verze0.cpp.o Kariera/CMakeFiles/Kariera.dir/Otazky_1.cpp.o
+build Kariera/Kariera: CXX_EXECUTABLE_LINKER__Kariera_Debug Kariera/CMakeFiles/Kariera.dir/Kariera.cpp.o Kariera/CMakeFiles/Kariera.dir/Otazky_1.cpp.o Kariera/CMakeFiles/Kariera.dir/Random.cpp.o Kariera/CMakeFiles/Kariera.dir/Textove_funkce.cpp.o Kariera/CMakeFiles/Kariera.dir/Etapa_1.cpp.o
   CONFIG = Debug
   DEP_FILE = Kariera/CMakeFiles/Kariera.dir/link.d
   FLAGS = -g

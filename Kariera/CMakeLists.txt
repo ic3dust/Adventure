@@ -15,7 +15,9 @@ add_executable(Kariera
     Textove_funkce.h
     Etapa_1.cpp
     Etapa_1.h
- "Colors.h")
+ "Colors.h"
+        Hra_prvocisla.h
+        Hra_prvocisla.cpp)
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET Kariera PROPERTY CXX_STANDARD 20)

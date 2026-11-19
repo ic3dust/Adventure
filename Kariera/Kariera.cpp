@@ -3,9 +3,11 @@
 
 #include "Kariera.h"
 #include "Etapa_1.h"
-
+#include "Hra_prvocisla.h"
 #include <time.h>	// rand()
 #include <stdlib.h> // rand()
+
+#include "Otazky_1.h"
 
 using namespace std;
 
@@ -97,6 +99,8 @@ int main()
 
 	// DALSI ETAPA
 	*/
+	hra_prvocisla();
+	otazka(10);
 	return 0;
     /*int vek = 1;
 

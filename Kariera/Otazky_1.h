@@ -1,4 +1,4 @@
 #pragma once
-int otazka(int vek);
-
+int otazka(int uroven);
+int hra_otazky();
 

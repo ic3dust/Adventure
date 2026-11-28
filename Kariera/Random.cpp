@@ -3,7 +3,11 @@
 #include <stdlib.h> // rand()
 
 
-//srand(time(NULL));//predat srand() time bez ulozeni do promenne = NULL
+//predat srand() time bez ulozeni do promenne = NULL
 int rand_range(int min, int max) {
-    return rand() % (max - min + 1) + min;
+
+    // ABYSTE ZAHRALI - ODKOMENTUJTE TENTO RADEK A ZAKOMENTUJTE "RETURN MIN"
+    //return rand() % (max - min + 1) + min;
+
+    return min;
 }

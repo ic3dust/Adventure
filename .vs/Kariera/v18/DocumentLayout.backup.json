@@ -3,20 +3,83 @@
   "WorkspaceRootPath": "D:\\proj\\Kariera\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Kariera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Kariera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Etapa_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Etapa_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Kariera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Kariera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Otazky_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Otazky_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Postup.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Postup.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Hra_prvocisla.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Hra_prvocisla.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Hra_vektory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Hra_vektory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Colors.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Colors.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Random.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Random.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Textove_funkce.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Textove_funkce.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Kariera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Kariera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Test_Neuspech.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Test_Neuspech.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Test_C.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Test_C.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Test_A.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Test_A.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Otazky_1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Otazky_1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Hra_prvocisla.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Hra_prvocisla.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Postup.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Postup.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\proj\\Kariera\\Kariera\\Hra_vektory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Kariera\\Hra_vektory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,59 +89,258 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Hra_vektory.cpp",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Hra_vektory.cpp",
+              "RelativeDocumentMoniker": "Kariera\\Hra_vektory.cpp",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Hra_vektory.cpp",
+              "RelativeToolTip": "Kariera\\Hra_vektory.cpp",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T18:58:51.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Colors.h",
-              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Colors.h",
-              "RelativeDocumentMoniker": "Kariera\\Colors.h",
-              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Colors.h",
-              "RelativeToolTip": "Kariera\\Colors.h",
-              "ViewState": "AgIAAAMAAAAAAAAAAADwvwcAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-11T21:23:08.951Z",
+              "Title": "Otazky_1.cpp",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Otazky_1.cpp",
+              "RelativeDocumentMoniker": "Kariera\\Otazky_1.cpp",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Otazky_1.cpp",
+              "RelativeToolTip": "Kariera\\Otazky_1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T18:26:54.308Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Etapa_1.cpp",
-              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Etapa_1.cpp",
-              "RelativeDocumentMoniker": "Kariera\\Etapa_1.cpp",
-              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Etapa_1.cpp",
-              "RelativeToolTip": "Kariera\\Etapa_1.cpp",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T21:22:52.84Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "Kariera.cpp",
               "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Kariera.cpp",
               "RelativeDocumentMoniker": "Kariera\\Kariera.cpp",
               "ToolTip": "D:\\proj\\Kariera\\Kariera\\Kariera.cpp",
               "RelativeToolTip": "Kariera\\Kariera.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwCQAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-11T21:22:51.785Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Colors.h",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Colors.h",
+              "RelativeDocumentMoniker": "Kariera\\Colors.h",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Colors.h",
+              "RelativeToolTip": "Kariera\\Colors.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-11T21:23:08.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Hra_prvocisla.cpp",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Hra_prvocisla.cpp",
+              "RelativeDocumentMoniker": "Kariera\\Hra_prvocisla.cpp",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Hra_prvocisla.cpp",
+              "RelativeToolTip": "Kariera\\Hra_prvocisla.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAD0AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T18:17:20.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Postup.cpp",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Postup.cpp",
+              "RelativeDocumentMoniker": "Kariera\\Postup.cpp",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Postup.cpp",
+              "RelativeToolTip": "Kariera\\Postup.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T18:53:48.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "stdio.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
+              "ViewState": "AgIAAH0CAAAAAAAAAAAEwIkCAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-28T08:52:04.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Etapa_1.cpp",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Etapa_1.cpp",
+              "RelativeDocumentMoniker": "Kariera\\Etapa_1.cpp",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Etapa_1.cpp",
+              "RelativeToolTip": "Kariera\\Etapa_1.cpp",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAswG0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-11T21:22:52.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Random.cpp",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Random.cpp",
+              "RelativeDocumentMoniker": "Kariera\\Random.cpp",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Random.cpp",
+              "RelativeToolTip": "Kariera\\Random.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-27T15:15:13.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Textove_funkce.cpp",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Textove_funkce.cpp",
+              "RelativeDocumentMoniker": "Kariera\\Textove_funkce.cpp",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Textove_funkce.cpp",
+              "RelativeToolTip": "Kariera\\Textove_funkce.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T18:46:35.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Kariera.h",
               "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Kariera.h",
               "RelativeDocumentMoniker": "Kariera\\Kariera.h",
               "ToolTip": "D:\\proj\\Kariera\\Kariera\\Kariera.h",
               "RelativeToolTip": "Kariera\\Kariera.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-10-24T10:00:17.827Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Test_A.txt",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Test_A.txt",
+              "RelativeDocumentMoniker": "Kariera\\Test_A.txt",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Test_A.txt",
+              "RelativeToolTip": "Kariera\\Test_A.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-27T15:17:13.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Test_C.txt",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Test_C.txt",
+              "RelativeDocumentMoniker": "Kariera\\Test_C.txt",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Test_C.txt",
+              "RelativeToolTip": "Kariera\\Test_C.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-27T15:17:31.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Test_Neuspech.txt",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Test_Neuspech.txt",
+              "RelativeDocumentMoniker": "Kariera\\Test_Neuspech.txt",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Test_Neuspech.txt",
+              "RelativeToolTip": "Kariera\\Test_Neuspech.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-27T15:18:31.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\proj\\Kariera\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "CMakeLists.txt",
+              "ToolTip": "D:\\proj\\Kariera\\CMakeLists.txt",
+              "RelativeToolTip": "CMakeLists.txt",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-27T15:25:56.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "Kariera\\CMakeLists.txt",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\CMakeLists.txt",
+              "RelativeToolTip": "Kariera\\CMakeLists.txt",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBoAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-27T15:26:24.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Otazky_1.h",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Otazky_1.h",
+              "RelativeDocumentMoniker": "Kariera\\Otazky_1.h",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Otazky_1.h",
+              "RelativeToolTip": "Kariera\\Otazky_1.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T18:49:18.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Postup.h",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Postup.h",
+              "RelativeDocumentMoniker": "Kariera\\Postup.h",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Postup.h",
+              "RelativeToolTip": "Kariera\\Postup.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T18:53:26.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Hra_prvocisla.h",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Hra_prvocisla.h",
+              "RelativeDocumentMoniker": "Kariera\\Hra_prvocisla.h",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Hra_prvocisla.h",
+              "RelativeToolTip": "Kariera\\Hra_prvocisla.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T18:51:15.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Hra_vektory.h",
+              "DocumentMoniker": "D:\\proj\\Kariera\\Kariera\\Hra_vektory.h",
+              "RelativeDocumentMoniker": "Kariera\\Hra_vektory.h",
+              "ToolTip": "D:\\proj\\Kariera\\Kariera\\Hra_vektory.h",
+              "RelativeToolTip": "Kariera\\Hra_vektory.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T18:59:01.036Z"
             }
           ]
         }

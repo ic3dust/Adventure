@@ -5,6 +5,7 @@
 #include <time.h>
 
 #include  "Random.h"
+#include  "Colors.h"
 
 // Funkcia na zistenie, či je číslo prvočíslo
 bool je_prvocislo(int n) {
@@ -18,17 +19,15 @@ bool je_prvocislo(int n) {
 }
 
 // Funkcia pre hru s prvočíslami
-void hra_prvocisla() {
-    // Inicializácia generátora náhodných čísel
-    srand(time(NULL));
+int hra_prvocisla() {
 
     // Vygenerovanie náhodného čísla od 10 do 50
     int zakladne_cislo = rand_range(10,50);
 
     printf("=========================================\n");
-    printf("   HRA: Nájdi nasledujúce 3 prvočísla    \n");
+    printf("   HRA: Najdi nasledujuce 3 prvocisla    \n");
     printf("=========================================\n");
-    printf("Vygenerované základné číslo je: **%d**\n\n", zakladne_cislo);
+    printf("Vygenerovane zakladne cislo je: %s*%d*%s\n\n", PIN, zakladne_cislo, WHI);
 
     // Nájdenie skutočných 3 prvočísel nasledujúcich po vygenerovanom čísle
     int skutocne_prvocisla[3];
@@ -48,21 +47,26 @@ void hra_prvocisla() {
     int skore = 0;
 
     for (int i = 0; i < 3; i++) {
-        printf("Zadaj %d. prvočíslo nasledujúce po %d: ", i + 1, zakladne_cislo);
+        printf("Zadaj %d. prvocislo nasledujuce po %s%d:%s ", i + 1, PIN, zakladne_cislo, WHI);
 
-        if (scanf("%d", &uzivatelov_vstup) != 1) {
-            printf("Neplatný vstup!\n");
-            return;
+        if (scanf_s("%d", &uzivatelov_vstup) != 1) {
+            printf("%sNeplatny vstup!%s\n", RED, WHI);
+            return skore;
         }
 
         // Kontrola, či je vstup prvočíslo a či je to presne to správne v poradí
         if (uzivatelov_vstup == skutocne_prvocisla[i]) {
-            printf(" -> Správne! %d je správne prvočíslo.\n", uzivatelov_vstup);
+            printf(" -> %sSpravne!%s %s%d%s je spravne prvocislo.\n", GR, WHI, PIN, uzivatelov_vstup, WHI);
             skore++;
         } else {
-            printf(" -> Nesprávne. Správne prvočíslo malo byť: %d\n", skutocne_prvocisla[i]);
+            printf(" -> %sNespravne%s. Spravne prvocislo malo byt: %s%d%s\n", RED, WHI, GR, skutocne_prvocisla[i], WHI);
         }
     }
 
-    printf("\nKoniec hry! Tvoje skóre: %d / 3\n", skore);
+    // pohyb podle vysledku prvociselne hry
+    printf("\nPrvocisla: %s%d / 3%s\n", GR, skore, WHI);
+    return skore;
+
+    
+
 }

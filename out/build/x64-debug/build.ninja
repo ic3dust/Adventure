@@ -79,6 +79,7 @@ build cmake_object_order_depends_target_Kariera: phony || .
 
 build Kariera\CMakeFiles\Kariera.dir\Kariera.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Kariera.cpp || cmake_object_order_depends_target_Kariera
   CONFIG = Debug
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
   OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
   OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
@@ -88,6 +89,7 @@ build Kariera\CMakeFiles\Kariera.dir\Kariera.cpp.obj: CXX_COMPILER__Kariera_unsc
 
 build Kariera\CMakeFiles\Kariera.dir\Otazky_1.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Otazky_1.cpp || cmake_object_order_depends_target_Kariera
   CONFIG = Debug
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
   OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
   OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
@@ -97,6 +99,7 @@ build Kariera\CMakeFiles\Kariera.dir\Otazky_1.cpp.obj: CXX_COMPILER__Kariera_uns
 
 build Kariera\CMakeFiles\Kariera.dir\Random.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Random.cpp || cmake_object_order_depends_target_Kariera
   CONFIG = Debug
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
   OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
   OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
@@ -106,6 +109,7 @@ build Kariera\CMakeFiles\Kariera.dir\Random.cpp.obj: CXX_COMPILER__Kariera_unsca
 
 build Kariera\CMakeFiles\Kariera.dir\Textove_funkce.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Textove_funkce.cpp || cmake_object_order_depends_target_Kariera
   CONFIG = Debug
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
   OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
   OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
@@ -115,6 +119,37 @@ build Kariera\CMakeFiles\Kariera.dir\Textove_funkce.cpp.obj: CXX_COMPILER__Karie
 
 build Kariera\CMakeFiles\Kariera.dir\Etapa_1.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Etapa_1.cpp || cmake_object_order_depends_target_Kariera
   CONFIG = Debug
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
+  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
+  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
+  TARGET_PDB = Kariera\Kariera.pdb
+  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+
+build Kariera\CMakeFiles\Kariera.dir\Hra_prvocisla.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Hra_prvocisla.cpp || cmake_object_order_depends_target_Kariera
+  CONFIG = Debug
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
+  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
+  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
+  TARGET_PDB = Kariera\Kariera.pdb
+  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+
+build Kariera\CMakeFiles\Kariera.dir\Hra_vektory.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Hra_vektory.cpp || cmake_object_order_depends_target_Kariera
+  CONFIG = Debug
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
+  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
+  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
+  TARGET_PDB = Kariera\Kariera.pdb
+  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+
+build Kariera\CMakeFiles\Kariera.dir\Postup.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Postup.cpp || cmake_object_order_depends_target_Kariera
+  CONFIG = Debug
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
   OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
   OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
@@ -130,7 +165,7 @@ build Kariera\CMakeFiles\Kariera.dir\Etapa_1.cpp.obj: CXX_COMPILER__Kariera_unsc
 #############################################
 # Link the executable Kariera\Kariera.exe
 
-build Kariera\Kariera.exe: CXX_EXECUTABLE_LINKER__Kariera_Debug Kariera\CMakeFiles\Kariera.dir\Kariera.cpp.obj Kariera\CMakeFiles\Kariera.dir\Otazky_1.cpp.obj Kariera\CMakeFiles\Kariera.dir\Random.cpp.obj Kariera\CMakeFiles\Kariera.dir\Textove_funkce.cpp.obj Kariera\CMakeFiles\Kariera.dir\Etapa_1.cpp.obj | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\manifest\segmentheap.manifest
+build Kariera\Kariera.exe: CXX_EXECUTABLE_LINKER__Kariera_Debug Kariera\CMakeFiles\Kariera.dir\Kariera.cpp.obj Kariera\CMakeFiles\Kariera.dir\Otazky_1.cpp.obj Kariera\CMakeFiles\Kariera.dir\Random.cpp.obj Kariera\CMakeFiles\Kariera.dir\Textove_funkce.cpp.obj Kariera\CMakeFiles\Kariera.dir\Etapa_1.cpp.obj Kariera\CMakeFiles\Kariera.dir\Hra_prvocisla.cpp.obj Kariera\CMakeFiles\Kariera.dir\Hra_vektory.cpp.obj Kariera\CMakeFiles\Kariera.dir\Postup.cpp.obj | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\manifest\segmentheap.manifest
   CONFIG = Debug
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -ZI
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console

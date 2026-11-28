@@ -1,2 +1,2 @@
 #pragma once//
-void hra_prvocisla();
+int hra_prvocisla();

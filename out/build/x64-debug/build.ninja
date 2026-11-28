@@ -11,7 +11,7 @@
 # =============================================================================
 
 # =============================================================================
-# Project: Kariera
+# Project: Adventure
 # Configurations: Debug
 # =============================================================================
 
@@ -39,13 +39,13 @@ include CMakeFiles\rules.ninja
 #############################################
 # Logical path to working directory; prefix for absolute paths.
 
-cmake_ninja_workdir = D$:\proj\Kariera\out\build\x64-debug\
+cmake_ninja_workdir = D$:\proj\Adventure\out\build\x64-debug\
 
 #############################################
 # Utility command for edit_cache
 
 build CMakeFiles\edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\proj\Kariera\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\proj\Adventure\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
   DESC = No interactive CMake dialog available...
   restat = 1
 
@@ -56,7 +56,7 @@ build edit_cache: phony CMakeFiles\edit_cache.util
 # Utility command for rebuild_cache
 
 build CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\proj\Kariera\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SD:\proj\Kariera -BD:\proj\Kariera\out\build\x64-debug"
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\proj\Adventure\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SD:\proj\Adventure -BD:\proj\Adventure\out\build\x64-debug"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
@@ -65,150 +65,150 @@ build rebuild_cache: phony CMakeFiles\rebuild_cache.util
 
 # =============================================================================
 # Write statements declared in CMakeLists.txt:
-# D:/proj/Kariera/CMakeLists.txt
+# D:/proj/Adventure/CMakeLists.txt
 # =============================================================================
 
 # =============================================================================
-# Object build statements for EXECUTABLE target Kariera
+# Object build statements for EXECUTABLE target Adventure
 
 
 #############################################
-# Order-only phony target for Kariera
+# Order-only phony target for Adventure
 
-build cmake_object_order_depends_target_Kariera: phony || .
+build cmake_object_order_depends_target_Adventure: phony || .
 
-build Kariera\CMakeFiles\Kariera.dir\Kariera.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Kariera.cpp || cmake_object_order_depends_target_Kariera
+build Adventure\CMakeFiles\Adventure.dir\Adventure.cpp.obj: CXX_COMPILER__Adventure_unscanned_Debug D$:\proj\Adventure\Adventure\Adventure.cpp || cmake_object_order_depends_target_Adventure
   CONFIG = Debug
-  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Adventure/Adventure/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
-  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
+  OBJECT_FILE_DIR = Adventure\CMakeFiles\Adventure.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
-build Kariera\CMakeFiles\Kariera.dir\Otazky_1.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Otazky_1.cpp || cmake_object_order_depends_target_Kariera
+build Adventure\CMakeFiles\Adventure.dir\Priklady.cpp.obj: CXX_COMPILER__Adventure_unscanned_Debug D$:\proj\Adventure\Adventure\Priklady.cpp || cmake_object_order_depends_target_Adventure
   CONFIG = Debug
-  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Adventure/Adventure/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
-  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
+  OBJECT_FILE_DIR = Adventure\CMakeFiles\Adventure.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
-build Kariera\CMakeFiles\Kariera.dir\Random.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Random.cpp || cmake_object_order_depends_target_Kariera
+build Adventure\CMakeFiles\Adventure.dir\Random.cpp.obj: CXX_COMPILER__Adventure_unscanned_Debug D$:\proj\Adventure\Adventure\Random.cpp || cmake_object_order_depends_target_Adventure
   CONFIG = Debug
-  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Adventure/Adventure/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
-  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
+  OBJECT_FILE_DIR = Adventure\CMakeFiles\Adventure.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
-build Kariera\CMakeFiles\Kariera.dir\Textove_funkce.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Textove_funkce.cpp || cmake_object_order_depends_target_Kariera
+build Adventure\CMakeFiles\Adventure.dir\Textove_funkce.cpp.obj: CXX_COMPILER__Adventure_unscanned_Debug D$:\proj\Adventure\Adventure\Textove_funkce.cpp || cmake_object_order_depends_target_Adventure
   CONFIG = Debug
-  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Adventure/Adventure/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
-  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
+  OBJECT_FILE_DIR = Adventure\CMakeFiles\Adventure.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
-build Kariera\CMakeFiles\Kariera.dir\Etapa_1.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Etapa_1.cpp || cmake_object_order_depends_target_Kariera
+build Adventure\CMakeFiles\Adventure.dir\Postava.cpp.obj: CXX_COMPILER__Adventure_unscanned_Debug D$:\proj\Adventure\Adventure\Postava.cpp || cmake_object_order_depends_target_Adventure
   CONFIG = Debug
-  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Adventure/Adventure/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
-  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
+  OBJECT_FILE_DIR = Adventure\CMakeFiles\Adventure.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
-build Kariera\CMakeFiles\Kariera.dir\Hra_prvocisla.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Hra_prvocisla.cpp || cmake_object_order_depends_target_Kariera
+build Adventure\CMakeFiles\Adventure.dir\Hra_prvocisla.cpp.obj: CXX_COMPILER__Adventure_unscanned_Debug D$:\proj\Adventure\Adventure\Hra_prvocisla.cpp || cmake_object_order_depends_target_Adventure
   CONFIG = Debug
-  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Adventure/Adventure/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
-  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
+  OBJECT_FILE_DIR = Adventure\CMakeFiles\Adventure.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
-build Kariera\CMakeFiles\Kariera.dir\Hra_vektory.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Hra_vektory.cpp || cmake_object_order_depends_target_Kariera
+build Adventure\CMakeFiles\Adventure.dir\Hra_vektory.cpp.obj: CXX_COMPILER__Adventure_unscanned_Debug D$:\proj\Adventure\Adventure\Hra_vektory.cpp || cmake_object_order_depends_target_Adventure
   CONFIG = Debug
-  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Adventure/Adventure/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
-  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
+  OBJECT_FILE_DIR = Adventure\CMakeFiles\Adventure.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
-build Kariera\CMakeFiles\Kariera.dir\Postup.cpp.obj: CXX_COMPILER__Kariera_unscanned_Debug D$:\proj\Kariera\Kariera\Postup.cpp || cmake_object_order_depends_target_Kariera
+build Adventure\CMakeFiles\Adventure.dir\Postup.cpp.obj: CXX_COMPILER__Adventure_unscanned_Debug D$:\proj\Adventure\Adventure\Postup.cpp || cmake_object_order_depends_target_Adventure
   CONFIG = Debug
-  DEFINES = -DPROJECT_DIR=\"D:/proj/Kariera/Kariera/\"
+  DEFINES = -DPROJECT_DIR=\"D:/proj/Adventure/Adventure/\"
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -std:c++20 -ZI
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
-  OBJECT_FILE_DIR = Kariera\CMakeFiles\Kariera.dir
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
+  OBJECT_FILE_DIR = Adventure\CMakeFiles\Adventure.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
 
 # =============================================================================
-# Link build statements for EXECUTABLE target Kariera
+# Link build statements for EXECUTABLE target Adventure
 
 
 #############################################
-# Link the executable Kariera\Kariera.exe
+# Link the executable Adventure\Adventure.exe
 
-build Kariera\Kariera.exe: CXX_EXECUTABLE_LINKER__Kariera_Debug Kariera\CMakeFiles\Kariera.dir\Kariera.cpp.obj Kariera\CMakeFiles\Kariera.dir\Otazky_1.cpp.obj Kariera\CMakeFiles\Kariera.dir\Random.cpp.obj Kariera\CMakeFiles\Kariera.dir\Textove_funkce.cpp.obj Kariera\CMakeFiles\Kariera.dir\Etapa_1.cpp.obj Kariera\CMakeFiles\Kariera.dir\Hra_prvocisla.cpp.obj Kariera\CMakeFiles\Kariera.dir\Hra_vektory.cpp.obj Kariera\CMakeFiles\Kariera.dir\Postup.cpp.obj | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\manifest\segmentheap.manifest
+build Adventure\Adventure.exe: CXX_EXECUTABLE_LINKER__Adventure_Debug Adventure\CMakeFiles\Adventure.dir\Adventure.cpp.obj Adventure\CMakeFiles\Adventure.dir\Priklady.cpp.obj Adventure\CMakeFiles\Adventure.dir\Random.cpp.obj Adventure\CMakeFiles\Adventure.dir\Textove_funkce.cpp.obj Adventure\CMakeFiles\Adventure.dir\Postava.cpp.obj Adventure\CMakeFiles\Adventure.dir\Hra_prvocisla.cpp.obj Adventure\CMakeFiles\Adventure.dir\Hra_vektory.cpp.obj Adventure\CMakeFiles\Adventure.dir\Postup.cpp.obj | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\manifest\segmentheap.manifest
   CONFIG = Debug
   FLAGS = /DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Ob0 /Od /RTC1 -ZI
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
   LINK_LIBRARIES = kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
   MANIFESTS = "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\manifest\segmentheap.manifest"
-  OBJECT_DIR = Kariera\CMakeFiles\Kariera.dir
+  OBJECT_DIR = Adventure\CMakeFiles\Adventure.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
-  TARGET_COMPILE_PDB = Kariera\CMakeFiles\Kariera.dir\
-  TARGET_FILE = Kariera\Kariera.exe
-  TARGET_IMPLIB = Kariera\Kariera.lib
-  TARGET_PDB = Kariera\Kariera.pdb
-  TARGET_SUPPORT_DIR = Kariera\CMakeFiles\Kariera.dir
+  TARGET_COMPILE_PDB = Adventure\CMakeFiles\Adventure.dir\
+  TARGET_FILE = Adventure\Adventure.exe
+  TARGET_IMPLIB = Adventure\Adventure.lib
+  TARGET_PDB = Adventure\Adventure.pdb
+  TARGET_SUPPORT_DIR = Adventure\CMakeFiles\Adventure.dir
 
 
 #############################################
 # Utility command for edit_cache
 
-build Kariera\CMakeFiles\edit_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\proj\Kariera\out\build\x64-debug\Kariera && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+build Adventure\CMakeFiles\edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\proj\Adventure\out\build\x64-debug\Adventure && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
   DESC = No interactive CMake dialog available...
   restat = 1
 
-build Kariera\edit_cache: phony Kariera\CMakeFiles\edit_cache.util
+build Adventure\edit_cache: phony Adventure\CMakeFiles\edit_cache.util
 
 
 #############################################
 # Utility command for rebuild_cache
 
-build Kariera\CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
-  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\proj\Kariera\out\build\x64-debug\Kariera && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SD:\proj\Kariera -BD:\proj\Kariera\out\build\x64-debug"
+build Adventure\CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\proj\Adventure\out\build\x64-debug\Adventure && "C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SD:\proj\Adventure -BD:\proj\Adventure\out\build\x64-debug"
   DESC = Running CMake to regenerate build system...
   pool = console
   restat = 1
 
-build Kariera\rebuild_cache: phony Kariera\CMakeFiles\rebuild_cache.util
+build Adventure\rebuild_cache: phony Adventure\CMakeFiles\rebuild_cache.util
 
 # =============================================================================
 # Target aliases.
 
-build Kariera: phony Kariera\Kariera.exe
+build Adventure: phony Adventure\Adventure.exe
 
-build Kariera.exe: phony Kariera\Kariera.exe
+build Adventure.exe: phony Adventure\Adventure.exe
 
 # =============================================================================
 # Folder targets.
@@ -216,16 +216,16 @@ build Kariera.exe: phony Kariera\Kariera.exe
 # =============================================================================
 
 #############################################
-# Folder: D:/proj/Kariera/out/build/x64-debug
+# Folder: D:/proj/Adventure/out/build/x64-debug
 
-build all: phony Kariera\all
+build all: phony Adventure\all
 
 # =============================================================================
 
 #############################################
-# Folder: D:/proj/Kariera/out/build/x64-debug/Kariera
+# Folder: D:/proj/Adventure/out/build/x64-debug/Adventure
 
-build Kariera\all: phony Kariera\Kariera.exe
+build Adventure\all: phony Adventure\Adventure.exe
 
 # =============================================================================
 # Built-in targets
@@ -234,14 +234,14 @@ build Kariera\all: phony Kariera\Kariera.exe
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja D$:\proj\Kariera\out\build\x64-debug\cmake_install.cmake D$:\proj\Kariera\out\build\x64-debug\Kariera\cmake_install.cmake: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\cmake\Microsoft\SegmentHeap.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeCCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeCXXCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeRCCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake D$:\proj\Kariera\CMakeLists.txt D$:\proj\Kariera\Kariera\CMakeLists.txt
+build build.ninja D$:\proj\Adventure\out\build\x64-debug\cmake_install.cmake D$:\proj\Adventure\out\build\x64-debug\Adventure\cmake_install.cmake: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\cmake\Microsoft\SegmentHeap.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeCCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeCXXCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeRCCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake D$:\proj\Adventure\Adventure\CMakeLists.txt D$:\proj\Adventure\CMakeLists.txt
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\cmake\Microsoft\SegmentHeap.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeCCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeCXXCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeRCCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake D$:\proj\Kariera\CMakeLists.txt D$:\proj\Kariera\Kariera\CMakeLists.txt: phony
+build C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCXXInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeCommonLanguageInclude.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeLanguageInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeRCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\CMakeCommonCompilerMacros.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Compiler\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCXXLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Internal\CMakeCommonLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Linker\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Linker\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-4.3\Modules\Platform\WindowsPaths.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\cmake\Microsoft\SegmentHeap.cmake CMakeCache.txt CMakeFiles\4.3.1-msvc1\CMakeCCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeCXXCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeRCCompiler.cmake CMakeFiles\4.3.1-msvc1\CMakeSystem.cmake D$:\proj\Adventure\Adventure\CMakeLists.txt D$:\proj\Adventure\CMakeLists.txt: phony
 
 
 #############################################

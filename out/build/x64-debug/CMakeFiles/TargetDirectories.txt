@@ -1,5 +1,5 @@
-D:/proj/Kariera/out/build/x64-debug/CMakeFiles/edit_cache.dir
-D:/proj/Kariera/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
-D:/proj/Kariera/out/build/x64-debug/Kariera/CMakeFiles/Kariera.dir
-D:/proj/Kariera/out/build/x64-debug/Kariera/CMakeFiles/edit_cache.dir
-D:/proj/Kariera/out/build/x64-debug/Kariera/CMakeFiles/rebuild_cache.dir
+D:/proj/Adventure/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/proj/Adventure/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+D:/proj/Adventure/out/build/x64-debug/Adventure/CMakeFiles/Adventure.dir
+D:/proj/Adventure/out/build/x64-debug/Adventure/CMakeFiles/edit_cache.dir
+D:/proj/Adventure/out/build/x64-debug/Adventure/CMakeFiles/rebuild_cache.dir
